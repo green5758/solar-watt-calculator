@@ -479,6 +479,18 @@
     {
       "slug": "bluetti-eb3a-for-electric-cooler-overlanding-rig",
       "date": "2026-12-17"
+    },
+    {
+      "slug": "jackery-1000-v2-for-pellet-stove-winter-grid-failure",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "ecoflow-delta-2-for-pellet-stove-winter-grid-failure",
+      "date": "2026-12-18"
+    },
+    {
+      "slug": "bluetti-ac180-for-pellet-stove-winter-grid-failure",
+      "date": "2026-12-18"
     }
   ]
 }
