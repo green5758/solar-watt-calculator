@@ -527,6 +527,18 @@
     {
       "slug": "bluetti-eb3a-for-pellet-stove-winter-grid-failure",
       "date": "2026-12-21"
+    },
+    {
+      "slug": "jackery-1000-v2-for-aquarium-heater-filter-pump-backup",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "ecoflow-delta-2-for-aquarium-heater-filter-pump-backup",
+      "date": "2026-12-22"
+    },
+    {
+      "slug": "bluetti-ac180-for-aquarium-heater-filter-pump-backup",
+      "date": "2026-12-22"
     }
   ]
 }
